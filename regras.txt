@@ -1,0 +1,3 @@
+Segmento = soja        -> exibir variedade, laboratório e multiplicador
+Amostragem = sim       -> exibir data da amostragem
+Há acordo comercial    -> abrir tarefa de negociação
